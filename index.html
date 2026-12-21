@@ -28,7 +28,61 @@ details{background:#fffdf8;border:1px solid var(--line);border-radius:13px;paddi
 footer{background:#2c0308;color:#d6bdb1;padding:34px 0 24px;font-size:11px}.foot-top{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:22px;border-bottom:1px solid #ffffff20}.footlinks{display:flex;flex-wrap:wrap;gap:21px;color:#f3dfd0;font-size:12px;font-weight:700}.disclaimer{max-width:970px;line-height:1.8;margin:19px 0 12px;color:#c9aaa0}.copyright{margin:0;color:#a9877e}
 @media(max-width:850px){.navlinks{display:none}.hero{padding:58px 0 65px}.hero-grid,.split{grid-template-columns:1fr}.hero-logo{width:min(78%,370px)}.hero-logo-wrap{margin:18px 0 8px}.grid3{grid-template-columns:1fr 1fr}}
 @media(max-width:580px){.container{width:calc(100% - 30px)}.nav{height:70px}.brand img{width:48px;height:48px}.brand b{font-size:13px}.nav>.btn{padding:10px 12px;font-size:11px}.hero{padding:48px 0 57px}h1{letter-spacing:-1.7px}.hero p{font-size:14px}.hero-logo{width:min(82%,310px);border-radius:23px}.hero-badge{right:0;font-size:10px}section{padding:58px 0}.grid3{grid-template-columns:1fr}.card{padding:22px}.contact-inner,.foot-top{align-items:flex-start;flex-direction:column}.info-panel{padding:24px}.actions .btn{width:100%}}
-</style>
+/* PREMIUM ANIMATED SHINE BUTTONS */
+
+.btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: all 0.3s ease;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -100%;
+  width: 45%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.65),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: buttonShine 3s infinite;
+  pointer-events: none;
+}
+
+@keyframes buttonShine {
+  0% {
+    left: -100%;
+  }
+  55%, 100% {
+    left: 160%;
+  }
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 8px 25px rgba(255,215,100,0.45);
+}
+
+/* SPECIAL DOWNLOAD BUTTON */
+
+.btn-red {
+  animation: buttonGlow 2s infinite alternate;
+}
+
+@keyframes buttonGlow {
+  from {
+    box-shadow: 0 0 5px rgba(255,200,80,0.2);
+  }
+  to {
+    box-shadow: 0 0 18px rgba(255,200,80,0.7);
+  }
+}</style>
 </head>
 <body>
 <div class="topbar">MASTER RUMMY REWARDS · FREE TO PLAY · ENJOY THE GAME RESPONSIBLY</div>
